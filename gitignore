@@ -1,0 +1,10 @@
+# Gowin generated files
+impl/
+*.gprj.user
+
+# cc65 / build outputs
+*.o
+program.bin
+program.map
+sw/**/program.hex
+__pycache__/

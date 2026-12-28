@@ -1,0 +1,62 @@
+[
+    {
+        "InstFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/top.v",
+        "InstLine": 12,
+        "InstName": "top",
+        "ModuleFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/top.v",
+        "ModuleLine": 12,
+        "ModuleName": "top",
+        "SubInsts": [
+            {
+                "InstFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/top.v",
+                "InstLine": 46,
+                "InstName": "cpu",
+                "ModuleFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/cpu6502.v",
+                "ModuleLine": 15,
+                "ModuleName": "cpu6502"
+            },
+            {
+                "InstFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/top.v",
+                "InstLine": 58,
+                "InstName": "u_ram",
+                "ModuleFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/ram.v",
+                "ModuleLine": 2,
+                "ModuleName": "ram",
+                "SubInsts": [
+                    {
+                        "InstFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/ram.v",
+                        "InstLine": 9,
+                        "InstName": "u_sp",
+                        "ModuleFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/gowin_sp/gowin_sp.v",
+                        "ModuleLine": 10,
+                        "ModuleName": "Gowin_SP"
+                    }
+                ]
+            },
+            {
+                "InstFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/top.v",
+                "InstLine": 60,
+                "InstName": "u_rom",
+                "ModuleFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/rom.v",
+                "ModuleLine": 3,
+                "ModuleName": "rom"
+            },
+            {
+                "InstFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/top.v",
+                "InstLine": 71,
+                "InstName": "u_uart",
+                "ModuleFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/uart_tx.v",
+                "ModuleLine": 2,
+                "ModuleName": "uart_tx"
+            },
+            {
+                "InstFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/top.v",
+                "InstLine": 76,
+                "InstName": "u_trace",
+                "ModuleFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/trace_dump.v",
+                "ModuleLine": 4,
+                "ModuleName": "trace_dump"
+            }
+        ]
+    }
+]

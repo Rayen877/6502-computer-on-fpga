@@ -1,0 +1,40 @@
+{
+    "Device": "GW2AR-18",
+    "Files": [
+        {
+            "Path": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/cpu6502.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/gowin_sp/gowin_sp.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/ram.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/rom.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/top.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/trace_dump.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/src/uart_tx.v",
+            "Type": "verilog"
+        }
+    ],
+    "IncludePath": [
+    ],
+    "LoopLimit": 2000,
+    "ResultFile": "C:/Gowin/Gowin_V1.9.12.04_x64/IDE/bin/Documents/6502_cpu/impl/temp/rtl_parser.result",
+    "Top": "top",
+    "VerilogStd": "verilog_2001",
+    "VhdlStd": "vhdl_93"
+}

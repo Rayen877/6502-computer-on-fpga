@@ -1,0 +1,18 @@
+-d C:\Gowin\Gowin_V1.9.12.04_x64\IDE\bin\Documents\6502_cpu\impl\gwsynthesis\6502_cpu.vg
+-p GW2AR-18-QFN88-8
+-pn GW2AR-LV18QN88C8/I7
+-cst C:\Gowin\Gowin_V1.9.12.04_x64\IDE\bin\Documents\6502_cpu\src\tangnano20k.cst
+-cfg C:\Gowin\Gowin_V1.9.12.04_x64\IDE\bin\Documents\6502_cpu\impl\pnr\device.cfg
+-sdc C:\Gowin\Gowin_V1.9.12.04_x64\IDE\bin\Documents\6502_cpu\src\tangnano20k.sdc
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-place_option 0
+-route_option 0
+-retiming_resource none
+-clock_route_order 0
+-correct_hold 1
+-route_maxfan 23
+-global_freq 100.000
