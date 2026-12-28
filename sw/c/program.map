@@ -1,0 +1,401 @@
+Modules list:
+-------------
+crt0.s.11640.0.o:
+    STARTUP           Offs=000000  Size=00001A  Align=00001  Fill=0000
+    VECTORS           Offs=000000  Size=000006  Align=00001  Fill=0000
+main.c.11640.1.o:
+    CODE              Offs=000000  Size=000064  Align=00001  Fill=0000
+    RODATA            Offs=000000  Size=000046  Align=00001  Fill=0000
+hal.c.11640.2.o:
+    CODE              Offs=000064  Size=0000CC  Align=00001  Fill=0000
+    RODATA            Offs=000046  Size=000011  Align=00001  Fill=0000
+delay.s.11640.3.o:
+    CODE              Offs=000130  Size=000020  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(_file.o):
+    DATA              Offs=000000  Size=00001E  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(_hextab.o):
+    RODATA            Offs=000057  Size=000010  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(_longminstr.o):
+    RODATA            Offs=000067  Size=00000C  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(_printf.o):
+    CODE              Offs=000150  Size=0003A2  Align=00001  Fill=0000
+    BSS               Offs=000000  Size=00002B  Align=00001  Fill=0000
+    DATA              Offs=00001E  Size=000003  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(_seterrno.o):
+    CODE              Offs=0004F2  Size=000009  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(addeqsp.o):
+    CODE              Offs=0004FB  Size=000011  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(addysp.o):
+    CODE              Offs=00050C  Size=00000E  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(axlong.o):
+    CODE              Offs=00051A  Size=00000D  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(copydata.o):
+    CODE              Offs=000527  Size=00002D  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(ctype.o):
+    RODATA            Offs=000073  Size=00008B  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(ctypemask.o):
+    CODE              Offs=000554  Size=00001E  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(decsp2.o):
+    CODE              Offs=000572  Size=00000D  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(decsp4.o):
+    CODE              Offs=00057F  Size=00000D  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(decsp6.o):
+    CODE              Offs=00058C  Size=00000D  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(errno.o):
+    BSS               Offs=00002B  Size=000002  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(fwrite.o):
+    CODE              Offs=000599  Size=00007B  Align=00001  Fill=0000
+    BSS               Offs=00002D  Size=000002  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(incsp1.o):
+    CODE              Offs=000614  Size=000007  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(incsp2.o):
+    CODE              Offs=00061B  Size=000016  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(incsp6.o):
+    CODE              Offs=000631  Size=000005  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(ldaxsp.o):
+    CODE              Offs=000636  Size=000009  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(ldptr1sp.o):
+    CODE              Offs=00063F  Size=00000C  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(lneg.o):
+    CODE              Offs=00064B  Size=00001E  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(lpush.o):
+    CODE              Offs=000669  Size=000021  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(ltoa.o):
+    CODE              Offs=00068A  Size=000095  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(mul.o):
+    CODE              Offs=00071F  Size=000045  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(mul8.o):
+    CODE              Offs=000764  Size=00003A  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(popptr1.o):
+    CODE              Offs=00079E  Size=00000E  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(printf.o):
+    CODE              Offs=0007AC  Size=000033  Align=00001  Fill=0000
+    BSS               Offs=00002F  Size=000001  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(push1.o):
+    CODE              Offs=0007DF  Size=000005  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(pusha.o):
+    CODE              Offs=0007E4  Size=000016  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(pushax.o):
+    CODE              Offs=0007FA  Size=00001A  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(pushwsp.o):
+    CODE              Offs=000814  Size=00001C  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(sp-compat.o):
+C:\cc65/lib/none.lib(staxsp.o):
+    CODE              Offs=000830  Size=00000B  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(strlen.o):
+    CODE              Offs=00083B  Size=000016  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(strlower.o):
+    CODE              Offs=000851  Size=000027  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(udiv.o):
+    CODE              Offs=000878  Size=00004F  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(vfprintf.o):
+    CODE              Offs=0008C7  Size=000061  Align=00001  Fill=0000
+    DATA              Offs=000021  Size=000008  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(zerobss.o):
+    CODE              Offs=000928  Size=000023  Align=00001  Fill=0000
+C:\cc65/lib/none.lib(zeropage.o):
+    ZEROPAGE          Offs=000000  Size=00001A  Align=00001  Fill=0000
+
+
+Segment list:
+-------------
+Name                   Start     End    Size  Align
+----------------------------------------------------
+ZEROPAGE              000002  00001B  00001A  00001
+DATA                  000200  000228  000029  00001
+BSS                   000229  000258  000030  00001
+STARTUP               00E000  00E019  00001A  00001
+CODE                  00E01A  00E964  00094B  00001
+RODATA                00E965  00EA62  0000FE  00001
+VECTORS               00FFFA  00FFFF  000006  00001
+
+
+Exports list by name:
+---------------------
+__BSS_RUN__               000229 RLA    __BSS_SIZE__              000030 REA    
+__DATA_LOAD__             00EA63 RLA    __DATA_RUN__              000200 RLA    
+__DATA_SIZE__             000029 REA    __RAM_SIZE__              001A00 REA    
+__RAM_START__             000200 RLA    __STACKSIZE__             000400 REA    
+__STARTUP__               000001 REA    ___errno                  000254 RLA    
+___seterrno               00E50C RLA    __ctype                   00E9D8 RLA    
+__ctypeidx                00E9E3 RLA    __hextab                  00E9BC RLA    
+__longminstr              00E9CC RLA    __printf                  00E25B RLA    
+_delay_ms                 00E14A RLA    _fwrite                   00E5B3 RLA    
+_ltoa                     00E6BC RLA    _main                     00E01A RLA    
+_printf                   00E7C6 RLA    _stdout                   00021A RLA    
+_strlen                   00E855 RLA    _strlower                 00E86B RLA    
+_uart_hex8                00E11A RLA    _ultoa                    00E6FD RLA    
+_vfprintf                 00E919 RLA    _write                    00E07E RLA    
+addeq0sp                  00E515 RLA    addysp                    00E527 RLA    
+axlong                    00E534 RLA    axulong                   00E53A RLA    
+c_sp                      000002 RLZ    copydata                  00E541 RLA    
+ctypemaskdirect           00E572 RLA    decsp2                    00E58C RLA    
+decsp4                    00E599 RLA    decsp6                    00E5A6 RLA    
+incsp1                    00E62E RLA    incsp2                    00E63D RLA    
+incsp6                    00E64B RLA    ldax0sp                   00E650 RLA    
+ldaxysp                   00E652 RLA    ldptr10sp                 00E659 RLA    
+mul8x16                   00E780 RLA    mul8x16a                  00E78A RLA    
+negeax                    00E665 RLA    popax                     00E635 RLA    
+popptr1                   00E7B8 RLA    ptr1                      00000A RLZ    
+ptr2                      00000C RLZ    ptr3                      00000E RLZ    
+ptr4                      000010 RLZ    push1                     00E7F9 RLA    
+pusha                     00E802 RLA    pusha0                    00E816 RLA    
+pushax                    00E818 RLA    pusheax                   00E68C RLA    
+pushwysp                  00E830 RLA    regbank                   000016 RLZ    
+sp                        000002 RLZ    sreg                      000004 RLZ    
+stax0sp                   00E84A RLA    tmp1                      000012 RLZ    
+tmp2                      000013 RLZ    tosudivax                 00E894 RLA    
+tosumulax                 00E739 RLA    zerobss                   00E942 RLA    
+
+
+
+Exports list by value:
+----------------------
+__STARTUP__               000001 REA    c_sp                      000002 RLZ    
+sp                        000002 RLZ    sreg                      000004 RLZ    
+ptr1                      00000A RLZ    ptr2                      00000C RLZ    
+ptr3                      00000E RLZ    ptr4                      000010 RLZ    
+tmp1                      000012 RLZ    tmp2                      000013 RLZ    
+regbank                   000016 RLZ    __DATA_SIZE__             000029 REA    
+__BSS_SIZE__              000030 REA    __DATA_RUN__              000200 RLA    
+__RAM_START__             000200 RLA    _stdout                   00021A RLA    
+__BSS_RUN__               000229 RLA    ___errno                  000254 RLA    
+__STACKSIZE__             000400 REA    __RAM_SIZE__              001A00 REA    
+_main                     00E01A RLA    _write                    00E07E RLA    
+_uart_hex8                00E11A RLA    _delay_ms                 00E14A RLA    
+__printf                  00E25B RLA    ___seterrno               00E50C RLA    
+addeq0sp                  00E515 RLA    addysp                    00E527 RLA    
+axlong                    00E534 RLA    axulong                   00E53A RLA    
+copydata                  00E541 RLA    ctypemaskdirect           00E572 RLA    
+decsp2                    00E58C RLA    decsp4                    00E599 RLA    
+decsp6                    00E5A6 RLA    _fwrite                   00E5B3 RLA    
+incsp1                    00E62E RLA    popax                     00E635 RLA    
+incsp2                    00E63D RLA    incsp6                    00E64B RLA    
+ldax0sp                   00E650 RLA    ldaxysp                   00E652 RLA    
+ldptr10sp                 00E659 RLA    negeax                    00E665 RLA    
+pusheax                   00E68C RLA    _ltoa                     00E6BC RLA    
+_ultoa                    00E6FD RLA    tosumulax                 00E739 RLA    
+mul8x16                   00E780 RLA    mul8x16a                  00E78A RLA    
+popptr1                   00E7B8 RLA    _printf                   00E7C6 RLA    
+push1                     00E7F9 RLA    pusha                     00E802 RLA    
+pusha0                    00E816 RLA    pushax                    00E818 RLA    
+pushwysp                  00E830 RLA    stax0sp                   00E84A RLA    
+_strlen                   00E855 RLA    _strlower                 00E86B RLA    
+tosudivax                 00E894 RLA    _vfprintf                 00E919 RLA    
+zerobss                   00E942 RLA    __hextab                  00E9BC RLA    
+__longminstr              00E9CC RLA    __ctype                   00E9D8 RLA    
+__ctypeidx                00E9E3 RLA    __DATA_LOAD__             00EA63 RLA    
+
+
+
+Imports list:
+-------------
+__BSS_RUN__ ([linker generated]):
+    zerobss.o                 common/zerobss.s:8
+__BSS_SIZE__ ([linker generated]):
+    zerobss.o                 common/zerobss.s:8
+__DATA_LOAD__ ([linker generated]):
+    copydata.o                common/copydata.s:8
+__DATA_RUN__ ([linker generated]):
+    copydata.o                common/copydata.s:8
+__DATA_SIZE__ ([linker generated]):
+    copydata.o                common/copydata.s:8
+__RAM_SIZE__ ([linker generated]):
+    crt0.s.11640.0.o          crt0.s:6
+__RAM_START__ ([linker generated]):
+    crt0.s.11640.0.o          crt0.s:6
+__STACKSIZE__ ([linker generated]):
+    crt0.s.11640.0.o          crt0.s:6
+__STARTUP__ (crt0.s.11640.0.o):
+    main.c.11640.1.o          main.c.11640.1.s:13
+___errno (errno.o):
+    _seterrno.o               /home/runner/work/cc65/cc65/asminc/errno.inc:7
+___seterrno (_seterrno.o):
+    fwrite.o                  /home/runner/work/cc65/cc65/asminc/errno.inc:9
+__ctype (ctype.o):
+    ctypemask.o               common/ctypemask.s:23
+__ctypeidx (ctype.o):
+    ctypemask.o               common/ctypemask.s:24
+__hextab (_hextab.o):
+    ltoa.o                    common/ltoa.s:10
+__longminstr (_longminstr.o):
+    ltoa.o                    common/ltoa.s:10
+__printf (_printf.o):
+    vfprintf.o                common/vfprintf.s:10
+_delay_ms (delay.s.11640.3.o):
+    main.c.11640.1.o          main.c.11640.1.s:16
+_fwrite (fwrite.o):
+    vfprintf.o                common/vfprintf.s:10
+_ltoa (ltoa.o):
+    _printf.o                 common/_printf.s:12
+_main (main.c.11640.1.o):
+    crt0.s.11640.0.o          crt0.s:4
+_printf (printf.o):
+    main.c.11640.1.o          main.c.11640.1.s:14
+_stdout (_file.o):
+    printf.o                  common/printf.s:8
+_strlen (strlen.o):
+    _printf.o                 common/_printf.s:13
+_strlower (strlower.o):
+    _printf.o                 common/_printf.s:13
+_uart_hex8 (hal.c.11640.2.o):
+    main.c.11640.1.o          main.c.11640.1.s:15
+_ultoa (ltoa.o):
+    _printf.o                 common/_printf.s:12
+_vfprintf (vfprintf.o):
+    printf.o                  common/printf.s:8
+_write (hal.c.11640.2.o):
+    fwrite.o                  common/fwrite.s:10
+addeq0sp (addeqsp.o):
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+addysp (addysp.o):
+    incsp6.o                  runtime/incsp6.s:8
+    fwrite.o                  common/fwrite.s:11
+    printf.o                  common/printf.s:8
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+axlong (axlong.o):
+    _printf.o                 common/_printf.s:11
+axulong (axlong.o):
+    _printf.o                 common/_printf.s:11
+c_sp (zeropage.o):
+    decsp4.o                  runtime/decsp4.s:8
+    popptr1.o                 runtime/popptr1.s:9
+    lpush.o                   runtime/lpush.s:13
+    decsp6.o                  runtime/decsp6.s:8
+    _printf.o                 /home/runner/work/cc65/cc65/asminc/zeropage.inc:11
+    vfprintf.o                common/vfprintf.s:11
+    staxsp.o                  runtime/staxsp.s:8
+    sp-compat.o               /home/runner/work/cc65/cc65/asminc/zeropage.inc:11
+    pushwsp.o                 runtime/pushwsp.s:8
+    pushax.o                  runtime/pushax.s:8
+    pusha.o                   runtime/pusha.s:8
+    printf.o                  common/printf.s:9
+    ldptr1sp.o                runtime/ldptr1sp.s:8
+    ldaxsp.o                  runtime/ldaxsp.s:8
+    incsp2.o                  runtime/incsp2.s:8
+    incsp1.o                  runtime/incsp1.s:8
+    decsp2.o                  runtime/decsp2.s:8
+    addysp.o                  runtime/addysp.s:8
+    addeqsp.o                 runtime/addeqsp.s:8
+    hal.c.11640.2.o           hal.c.11640.2.s:10
+    main.c.11640.1.o          main.c.11640.1.s:10
+copydata (copydata.o):
+    crt0.s.11640.0.o          crt0.s:5
+ctypemaskdirect (ctypemask.o):
+    strlower.o                common/strlower.s:14
+decsp2 (decsp2.o):
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+decsp4 (decsp4.o):
+    lpush.o                   runtime/lpush.s:12
+decsp6 (decsp6.o):
+    _printf.o                 common/_printf.s:11
+incsp1 (incsp1.o):
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+incsp2 (incsp2.o):
+    popptr1.o                 runtime/popptr1.s:8
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+incsp6 (incsp6.o):
+    fwrite.o                  common/fwrite.s:11
+    vfprintf.o                common/vfprintf.s:9
+ldax0sp (ldaxsp.o):
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+ldaxysp (ldaxsp.o):
+    fwrite.o                  common/fwrite.s:11
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+ldptr10sp (ldptr1sp.o):
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+mul8x16 (mul8.o):
+    mul.o                     runtime/mul.s:8
+mul8x16a (mul8.o):
+    mul.o                     runtime/mul.s:8
+negeax (lneg.o):
+    ltoa.o                    common/ltoa.s:9
+popax (incsp2.o):
+    ltoa.o                    common/ltoa.s:9
+    _printf.o                 common/_printf.s:11
+popptr1 (popptr1.o):
+    udiv.o                    runtime/udiv.s:9
+    mul8.o                    runtime/mul8.s:9
+    mul.o                     runtime/mul.s:9
+    ltoa.o                    common/ltoa.s:9
+ptr1 (zeropage.o):
+    udiv.o                    runtime/udiv.s:10
+    strlower.o                common/strlower.s:13
+    popptr1.o                 runtime/popptr1.s:9
+    mul8.o                    runtime/mul8.s:10
+    mul.o                     runtime/mul.s:10
+    ltoa.o                    common/ltoa.s:11
+    fwrite.o                  common/fwrite.s:14
+    _printf.o                 /home/runner/work/cc65/cc65/asminc/zeropage.inc:12
+    zerobss.o                 common/zerobss.s:9
+    vfprintf.o                common/vfprintf.s:11
+    printf.o                  common/printf.s:9
+    ldptr1sp.o                runtime/ldptr1sp.s:8
+    copydata.o                common/copydata.s:9
+    hal.c.11640.2.o           hal.c.11640.2.s:11
+ptr2 (zeropage.o):
+    strlower.o                common/strlower.s:13
+    ltoa.o                    common/ltoa.s:11
+    _printf.o                 /home/runner/work/cc65/cc65/asminc/zeropage.inc:12
+    copydata.o                common/copydata.s:9
+ptr3 (zeropage.o):
+    ltoa.o                    common/ltoa.s:11
+ptr4 (zeropage.o):
+    udiv.o                    runtime/udiv.s:10
+    strlen.o                  common/strlen.s:12
+    mul8.o                    runtime/mul8.s:10
+    mul.o                     runtime/mul.s:10
+push1 (push1.o):
+    _printf.o                 common/_printf.s:11
+    vfprintf.o                common/vfprintf.s:9
+pusha (pusha.o):
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+    main.c.11640.1.o          main.c.11640.1.s:87
+pusha0 (pushax.o):
+    push1.o                   runtime/push1.s:8
+    fwrite.o                  common/fwrite.s:11
+    main.c.11640.1.o          main.c.11640.1.s:87
+pushax (pushax.o):
+    fwrite.o                  common/fwrite.s:11
+    _printf.o                 common/_printf.s:11
+    printf.o                  common/printf.s:8
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+    main.c.11640.1.o          main.c.11640.1.s:87
+pusheax (lpush.o):
+    _printf.o                 common/_printf.s:11
+pushwysp (pushwsp.o):
+    fwrite.o                  common/fwrite.s:11
+    vfprintf.o                common/vfprintf.s:9
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+regbank (zeropage.o):
+    _printf.o                 /home/runner/work/cc65/cc65/asminc/zeropage.inc:14
+sp (sp-compat.o):
+    crt0.s.11640.0.o          crt0.s:7
+sreg (zeropage.o):
+    lneg.o                    runtime/lneg.s:11
+    udiv.o                    runtime/udiv.s:10
+    ltoa.o                    common/ltoa.s:11
+    lpush.o                   runtime/lpush.s:13
+    axlong.o                  runtime/axlong.s:9
+    _printf.o                 /home/runner/work/cc65/cc65/asminc/zeropage.inc:11
+stax0sp (staxsp.o):
+    hal.c.11640.2.o           hal.c.11640.2.s:172
+tmp1 (zeropage.o):
+    mul.o                     runtime/mul.s:10
+    ltoa.o                    common/ltoa.s:11
+    _printf.o                 /home/runner/work/cc65/cc65/asminc/zeropage.inc:13
+    copydata.o                common/copydata.s:9
+    delay.s.11640.3.o         delay.s:4
+tmp2 (zeropage.o):
+    delay.s.11640.3.o         delay.s:4
+tosudivax (udiv.o):
+    fwrite.o                  common/fwrite.s:12
+tosumulax (mul.o):
+    fwrite.o                  common/fwrite.s:12
+zerobss (zerobss.o):
+    crt0.s.11640.0.o          crt0.s:5
+
