@@ -6,7 +6,11 @@ A small 8-bit computer built in Verilog on the Sipeed Tang Nano 20K FPGA: a MOS 
 
 A C program compiled with cc65, running on the board:
 
-<!-- Replace this line: drag your video here in GitHub's editor -->
+
+
+https://github.com/user-attachments/assets/96b17a4d-0600-4bb5-b2e8-2b95a19308ae
+
+
 
 ## Features
 - 6502 core with all 151 official opcodes, decimal mode, IRQ, NMI and reset
